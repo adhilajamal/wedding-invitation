@@ -1,0 +1,43 @@
+// All the invitation content lives here — edit this file to change text, date, venue or music.
+export const wedding = {
+  blessing: {
+    arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    translation: "In the Name of Allah",
+  },
+  // Bride's side invitation — the bride's name is shown first everywhere.
+  bride: { firstName: "Adhila", fullName: "Adhila Jamal K U" },
+  groom: { firstName: "Shabin", fullName: "Mohammed Shabin Shamsuddin" },
+  date: {
+    start: "2026-12-26T11:00:00+05:30",
+    end: "2026-12-26T14:00:00+05:30",
+    timezone: "Asia/Kolkata",
+  },
+  venue: {
+    name: "Rose Garden House",
+    address: "At the bride’s residence",
+    // Paste the Google Maps share link for the house here to show a "View on Google Maps" button.
+    mapsUrl: "",
+  },
+  cover: {
+    eyebrow: "Bismillah",
+    title: "The wedding of",
+    openLabel: "Open Invitation",
+  },
+  invitation: {
+    lead: "Together with love and Allah’s blessings,",
+    invite: "Invite you to celebrate the beginning of our beautiful journey.",
+    inShaAllah: "إِنْ شَاءَ اللَّهُ",
+  },
+  closing: {
+    arabic: "وَخَلَقْنَاكُمْ أَزْوَاجًا",
+    translation: "And We created you in pairs",
+    source: "Qur’an 78:8",
+    message: "Your presence and duas would mean the world to us.",
+  },
+  music: {
+    src: "music/wedding-song.mp3",
+    title: "Wedding song",
+    volume: 0.6,
+    end: 30, // play only the first 30 seconds, then loop back to the start
+  },
+};
