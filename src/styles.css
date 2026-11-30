@@ -219,8 +219,6 @@ p { margin: 0; }
 .couple { position: relative; margin: 14px auto 18px; max-width: 580px; opacity: 0; }
 /* Starts while the cover fades out, so the photo glides up from below the screen. */
 .couple.is-rising { animation: rise-up 1.8s var(--ease-out) 0.45s forwards; }
-/* Hold the text below until the photo has settled, so it doesn't glide over it. */
-.couple.is-rising ~ [data-reveal] { transition-delay: 1.7s; }
 @keyframes rise-up {
   from { opacity: 0; transform: translateY(75vh); }
   60% { opacity: 1; }

@@ -8,8 +8,8 @@ export const wedding = {
   bride: { firstName: "Adhila", fullName: "Adhila Jamal K U" },
   groom: { firstName: "Shabin", fullName: "Mohammed Shabin Shamsuddin" },
   date: {
-    start: "2026-12-26T11:00:00+05:30",
-    end: "2026-12-26T14:00:00+05:30",
+    start: "2026-12-26T12:00:00+05:30",
+    end: "2026-12-26T15:00:00+05:30",
     timezone: "Asia/Kolkata",
   },
   venue: {
