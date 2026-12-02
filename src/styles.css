@@ -282,8 +282,17 @@ p { margin: 0; }
 .countdown__message { font-size: 1.5rem; font-style: italic; color: var(--ink); }
 .countdown__message span { display: block; margin-top: 6px; font-size: 1.05rem; color: var(--ink-soft); }
 
-.closing .caps--gold { margin-top: 4px; }
-.closing__source { margin-top: 4px; font-size: 0.95rem; font-style: italic; color: var(--ink-soft); }
+.dua-card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 28px 22px 26px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 10px;
+  background: var(--card);
+}
+.closing__heading { margin-bottom: 10px; }
+.closing__dua span { display: block; }
+.closing__translation { margin: 12px auto 0; max-width: 34ch; font-size: clamp(1.15rem, 3.6vw, 1.35rem); color: var(--ink); text-wrap: balance; }
 .closing .heart-divider--small { margin: 18px 0; }
 .closing__message { font-size: clamp(1.25rem, 3.8vw, 1.45rem); color: var(--ink); }
 

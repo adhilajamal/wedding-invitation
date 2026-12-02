@@ -29,9 +29,10 @@ export const wedding = {
     inShaAllah: "إِنْ شَاءَ اللَّهُ",
   },
   closing: {
-    arabic: "وَخَلَقْنَاكُمْ أَزْوَاجًا",
-    translation: "And We created you in pairs",
-    source: "Qur’an 78:8",
+    heading: "A dua for the couple",
+    // Each entry is shown on its own line.
+    arabic: ["بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا", "وَجَمَعَ بَيْنَكُمَا بِخَيْرٍ"],
+    translation: "May Allah bless you both, shower His blessings upon you both, and unite you both in goodness.",
     message: "Your presence and duas would mean the world to us.",
   },
   music: {

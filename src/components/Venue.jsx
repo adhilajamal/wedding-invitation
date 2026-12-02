@@ -29,9 +29,15 @@ export function Venue() {
       <Sprig heart={false} />
 
       <div className="closing" data-reveal>
-        <p className="arabic arabic--small" lang="ar" dir="rtl">{closing.arabic}</p>
-        <p className="caps caps--gold">{closing.translation}</p>
-        <p className="closing__source">{closing.source}</p>
+        <div className="dua-card">
+          <p className="caps caps--gold closing__heading">{closing.heading}</p>
+          <p className="arabic arabic--small closing__dua" lang="ar" dir="rtl">
+            {closing.arabic.map((line) => (
+              <span key={line}>{line}</span>
+            ))}
+          </p>
+          <p className="italic closing__translation">“{closing.translation}”</p>
+        </div>
         <HeartDivider small />
         <p className="italic closing__message">{closing.message}</p>
       </div>
