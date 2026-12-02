@@ -5,8 +5,8 @@ export const wedding = {
     translation: "In the Name of Allah",
   },
   // Bride's side invitation — the bride's name is shown first everywhere.
-  bride: { firstName: "Adhila", fullName: "Adhila Jamal K U" },
-  groom: { firstName: "Shabin", fullName: "Mohammed Shabin Shamsuddin" },
+  bride: { firstName: "Adhila", fullName: "Adhila Jamal K U", parents: "D/o Jamal K U & Nadira Jamal" },
+  groom: { firstName: "Shabin", fullName: "Mohammed Shabin Shamsuddin", parents: "S/o Shamsuddin & Shameena Shamsuddin" },
   date: {
     start: "2026-12-26T13:00:00+05:30",
     end: "2026-12-26T16:00:00+05:30",

@@ -33,10 +33,12 @@ export function Invitation({ titleRef, opened }) {
         <p className="italic invitation__lead">{invitation.lead}</p>
         <p className="invitation__names">
           <span>{bride.fullName}</span>
+          <span className="invitation__parents">{bride.parents}</span>
           <span className="amp" aria-hidden="true">
             <span className="line" />&amp;<span className="line" />
           </span>
           <span>{groom.fullName}</span>
+          <span className="invitation__parents">{groom.parents}</span>
         </p>
         <p className="italic invitation__invite">{invitation.invite}</p>
         <p className="arabic arabic--small" lang="ar" dir="rtl">{invitation.inShaAllah}</p>
